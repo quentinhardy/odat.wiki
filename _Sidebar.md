@@ -1,2 +1,2 @@
 * **Modules:**
-  * [all: starting point](https://github.com/quentinhardy/odat/wiki/all)
+  * [**all**](https://github.com/quentinhardy/odat/wiki/all)
