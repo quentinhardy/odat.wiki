@@ -1,3 +1,2 @@
-**Modules:**
-
-[all](https://github.com/quentinhardy/odat/wiki/all)
+* Modules:
+  * [all](https://github.com/quentinhardy/odat/wiki/all)
