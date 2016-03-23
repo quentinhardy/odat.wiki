@@ -1,8 +1,8 @@
-## *tnscmd* module
+# _tnscmd_ module: Get information without authentication
 
-This module can be used to communicate directly with the Oracle's TNS listener.
+This module can be used to communicate directly with the TNS listener without authentication.
 
-* If you would like to know alias defined on the listener, you could use this following command:
+* If you would like to know the alias defined on the TNS listener, you could use this following command:
 ```bash
 ./odat.py tnscmd -s $SERVER -p $PORT --ping
 ```
