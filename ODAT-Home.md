@@ -12,54 +12,6 @@ Here are some examples to understand how to use ODAT.
 ./odat.py all -h
 ```
 
-##  *all* module
-
-The *all* module allows you to run all modules (depends on options that you have purchased).
-
-It is useful __when you want to known what you can do on a database server (with a valid SID or no, with a valid Oracle account or no)__.
-
-* run all ODAT modules on the 192.168.142.73 Oracle database server listening on the 1521 port:
-```bash
-./odat.py all -s 192.168.142.73 -p 1521
-```
-ODAT will search valid SID.
-It will search valid Oracle accounts on each Oracle Instance (SID) found. You can specify an option for credentials (see *--accounts-file*, *--accounts-files*, *--login-as-pwd*).
-For each valid account on each valid instance (SID), it will give you what each user can do (e.g. reverse shell, read files, become DBA).
-
-* If you known a SID (ex: *ORCL*):
-```bash
-./odat.py all -s 192.168.142.73 -p 1521 -d ORCL
-```
-
-* If you don't known a SID, you will can give the number of character maximum and the charset to use (for the brute force attack) and the file containing SID (for the dictionary attack):
-```bash
-./odat.py all -s 192.168.142.73 -p 1521 --sids-max-size=3 --sid-charset='abc' --accounts-file=accounts.txt
-```
-
-* If you known a SID (ex: *ORCL*) and an account (*SYS/password*):
-```bash
-./odat.py all -s $SERVER -p $PORT -d $SID -U $USER -P $PASSWORD
-```
-
-## *tnscmd* module
-
-This module can be used to communicate directly with the Oracle's TNS listener.
-
-* If you would like to know alias defined on the listener, you could use this following command:
-```bash
-./odat.py tnscmd -s $SERVER -p $PORT --ping
-```
-
-* To know the remote database version, the following command can be used:
-```bash
-./odat.py tnscmd -s $SERVER -p $PORT --version
-```
-
-* To know the remote database status, the following command can be used:
-```bash
-./odat.py tnscmd -s $SERVER -p $PORT --status
-```
-
 ## *sidguesser* module
 
 
@@ -453,6 +405,19 @@ SELECT text FROM all_source WHERE name='WRAPPED_OBJECT' ORDER BY line
 ```
 
 * Notice these 2 previous commands underlines system privileges that can be exploited by this module to gain privileged access.
+
+## *tnspoison* module
+
+* This module (_tnspoison_) exploits the TNS listener poisoning attack (CVE-2012-1675). 
+* A remote attacker, who is __not authenticated__ to the database, can conduct a Man in The Middle (MiTM) attack to hijack connections of legitimate users and execute arbitrary database commands. To exploit this vulnerability, the attacker needs to perform a remote registration of a database instance.
+* Notice that __all 10g or 11g versions__ I have tested __are vulnerable__ to TNS poisoning attack after a default installation.
+
+* This module can be used to exploit the vulnerability or to check if the target is vulnerable.  To check if the target is vulnerable:
+```bash
+./odat.py tnspoison -s $SERVER -d $ID --test-module
+```
+
+* To exploit this vulnerability, the module will begin by running a simple application proxy locally. After, the module will send frequently TNS registration packets to the database for redirecting new connections from database users to the proxy. When this local proxy receives a new connection from a database user, it will forward the connection to the database. It is then possible to modify SQL requests sent to the database by legitimate users or applications.
 
 ---
 | __Quentin HARDY__    |
