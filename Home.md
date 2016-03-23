@@ -1,1 +1,1 @@
-Welcome to the odat wiki!
+This wiki explains how to use ODAT (Oracle Database Attacking Tool) during security assessments.
