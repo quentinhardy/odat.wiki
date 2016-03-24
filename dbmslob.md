@@ -1,4 +1,4 @@
-# *dbmslob* module: to download files
+# Download files
 
 This module uses the DBMS_LOB Oracle library to download files remotely.
 
