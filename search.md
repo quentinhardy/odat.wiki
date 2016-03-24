@@ -1,4 +1,4 @@
-# *search* module
+# Search in column names
 
 This module is useful for searching in column names quickly.
 
