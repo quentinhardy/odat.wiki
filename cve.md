@@ -1,4 +1,4 @@
-# *CVE* module: to exploit some _local_ CVE
+# Exploit some _local_ CVE
 
 This module can be used to exploit these following CVE:
 * [CVE-2014-4237](https://twitter.com/gokhanatil/status/595853921479991297): A user authenticated can modify all tables who can select even if he has not the privilege to modify them normally (no ALTER privilege).
