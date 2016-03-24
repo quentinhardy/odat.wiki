@@ -1,4 +1,4 @@
-# _utltcp_ module: to scan ports
+# To scan ports
 
 This module can be used to scan ports and it can be used to forge and send TCP packet (ex: HTTP request).
  
