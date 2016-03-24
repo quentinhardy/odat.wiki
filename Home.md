@@ -1,6 +1,6 @@
 # In progress...
 
-This wiki explains how to use __ODAT__ (__O__racle __D__atabase __A__ttacking __T__ool) during security assessments.
+This wiki explains how to use __ODAT__ (**O**racle **D**atabase **A**ttacking **T**ool) during security assessments.
 
 Explanations and examples are organized by ODAT module in this Wiki (see on the right).
 
