@@ -1,4 +1,4 @@
-# _dbmsxslprocessor_ module: to upload a file
+# Upload a file
 
 This module can be used to upload a file on a remote database server:
 
