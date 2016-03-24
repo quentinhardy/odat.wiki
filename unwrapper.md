@@ -1,4 +1,4 @@
-# *unwrapper* module: to unwrapp PL/SQL code
+# Unwrapp PL/SQL code
 
 This module allows you to unwrap PL/SQL source code wrapped (Oracle 10, 11 and 12).
 
