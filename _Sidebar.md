@@ -5,3 +5,5 @@
   * [**sidguesser**](https://github.com/quentinhardy/odat/wiki/sidguesser)
   * [**passwordguesser**](https://github.com/quentinhardy/odat/wiki/passwordguesser)
   * [**utlhttp**](https://github.com/quentinhardy/odat/wiki/utlhttp)
+  * [**httpuritype**](https://github.com/quentinhardy/odat/wiki/httpuritype)
+  * [**ctxsys**](https://github.com/quentinhardy/odat/wiki/ctxsys)
