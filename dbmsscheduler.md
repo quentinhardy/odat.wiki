@@ -1,4 +1,4 @@
-# *dbmsscheduler* module: to get a reverse shell
+# Get a reverse shell
 
 This module can be used to execute system commands on a remote database server. Useful to get a __reverse tcp shell__.
 
