@@ -1,4 +1,4 @@
-# *tnspoison* module: to exploit the TNS poison attack (CVE-2012-1675)
+# Exploit the TNS poison attack (CVE-2012-1675)
 
 Credit goes to [Joxean Koret](http://seclists.org/fulldisclosure/2012/Apr/204) & [donctl](https://github.com/donctl). Thanks to them.
 
