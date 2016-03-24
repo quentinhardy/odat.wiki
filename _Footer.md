@@ -1,5 +1,4 @@
 ---
-| __Quentin HARDY__    |
-| ------------- |
-| __quentin.hardy@bt.com__    |
-| __qhardyfr@gmail.com__  |
+Quentin HARDY
+* quentin.hardy@bt.com
+* qhardyfr@gmail.com
