@@ -1,4 +1,4 @@
-# *stealRemotePwds* module: to exploit CVE-2012-3137
+# Exploit CVE-2012-3137
 
 This module allows you to exploit the [CVE-2012-3137](http://www.cvedetails.com/cve/CVE-2012-3137/) vulnerability easily.
 
