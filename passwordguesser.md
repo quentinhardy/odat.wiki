@@ -1,4 +1,4 @@
-# _passwordguesser_ module: to search a valid Oracle account
+# Search valid Oracle accounts remotely
 
 This module has been created for trying to guess Oracle users' passwords only.
 You must have a valid SID for running this module.
