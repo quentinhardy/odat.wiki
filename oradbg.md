@@ -1,4 +1,4 @@
-# *oradbg* module: execute system commands
+# Execute system commands
 
 This module can be used to execute system commands on a remote database server:
 
