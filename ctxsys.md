@@ -1,4 +1,4 @@
-# _ctxsys_ module: to download files
+# Download files
 
 This module can be used to download a file stored on the database server:
 
