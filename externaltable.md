@@ -1,4 +1,4 @@
-# _externaltable_ module: to execute remote script and download files
+# Execute remote script and download files
 
 This module can be used to download files or to run script remotely.
 
