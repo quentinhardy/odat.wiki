@@ -1,4 +1,4 @@
-# *privesc* module: To become DBA
+# Become DBA with system privileges
 
 This module allows you to gain privileged access (e.g. DBA) using [**system privileges**](https://docs.oracle.com/cd/E21901_01/timesten.1122/e21642/privileges.htm#TTSQL339) given to Oracle user used to launch this module. It can be used to get all system privileges given to the current Oracle user also.
 
