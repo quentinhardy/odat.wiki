@@ -1,4 +1,4 @@
-# the first module to use!**
+# The first module to use!**
 
 The *all* module allows you to **run all modules** (depends on options that you have purchased).
 
