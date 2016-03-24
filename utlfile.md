@@ -1,4 +1,4 @@
-# *utlfile* module: to download and upload files 
+# Download and upload files 
 
 This module can be used to upload a file, download a file or delete a remote file.
 
