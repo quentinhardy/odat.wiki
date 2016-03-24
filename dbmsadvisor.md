@@ -1,4 +1,4 @@
-# *dbmsadvisor* module: to upload files
+# Upload files
 
 This module can be used to upload a file on the server.
 
