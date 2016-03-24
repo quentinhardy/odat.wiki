@@ -1,4 +1,4 @@
-# *userlikepwd* module: To test each username as password
+# Test each username as password
 
 When you are authenticated, this module takes all Oracle users and tries to connect to the database using the username as password (lowercase & uppercase value).
 
