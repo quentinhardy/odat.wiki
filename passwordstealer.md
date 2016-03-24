@@ -1,4 +1,4 @@
-# *passwordstealer* module: to get Oracle hashed passwords
+# Get Oracle hashed passwords
 
 This module has been created for getting hashed password of Oracle users quickly (in DBA_USERS or SYS.USER$) and hashed passwords from the history.
 
