@@ -1,4 +1,4 @@
-# _tnscmd_ module: Get information without authentication
+# Get information without authentication
 
 This module can be used to communicate directly with the TNS listener without authentication.
 
