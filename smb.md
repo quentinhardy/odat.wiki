@@ -1,5 +1,5 @@
 
-# *smb* module: to capture SMB authentication
+# Capture SMB authentication
 
 This module allows to capture a SMB authentication.
 
