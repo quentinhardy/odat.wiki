@@ -1,4 +1,4 @@
-# _sidguesser_ module: to search valid SIDs
+# Search valid SIDs
 
 * You can give the file name which contains a SID list:
 ```bash
