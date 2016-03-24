@@ -1,4 +1,4 @@
-# *java* module: To get a remote shell
+# Get a remote shell
 
 This module can be used to execute system commands on a remote database server. Useful to get a __shell__ or a __reverse tcp shell__.
 
