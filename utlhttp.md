@@ -1,4 +1,4 @@
-# to forge http requests
+# To forge http requests
 
 This module is useful when you want to forge HTTP requests. You can send and receive HTTP request from the database server with this module. It can be used to scan ports of a remote server from the database server. It is useful to know which *localhost* ports are listening for example.
 
