@@ -1,3 +1,1 @@
-Quentin HARDY
-* quentin.hardy@bt.com
-* qhardyfr@gmail.com
+**Quentin HARDY**: quentin.hardy@bt.com   or   qhardyfr@gmail.com
