@@ -1,4 +1,4 @@
-# httpuritype module: to forge HTTP requests also
+# Forge HTTP requests also
 
 This module can be used to scan ports and to forge some HTTP requests:
 
